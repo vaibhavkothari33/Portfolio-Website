@@ -42,13 +42,16 @@ declare global {
 }
 
 const TWEET_URLS = [
+  "https://x.com/sythraai/status/2122240140097855683",
   "https://x.com/VaibhavKotharii/status/2040847487720955934",
-  "https://x.com/VaibhavKotharii/status/1993783785440301222",
-  "https://x.com/VaibhavKotharii/status/1992941383297167649",
+  "https://x.com/VaibhavKotharii/status/2120420972822139254",
+  // "https://x.com/VaibhavKotharii/status/1993783785440301222",
   "https://twitter.com/VaibhavKotharii/status/1924217560813216110",
-  "https://x.com/VaibhavKotharii/status/1992303748035776755",
+  "https://x.com/VaibhavKotharii/status/2125588192590196863",
+  "https://x.com/VaibhavKotharii/status/1992941383297167649",
+  // "https://x.com/VaibhavKotharii/status/1992303748035776755",
   // "https://x.com/VaibhavKotharii/status/2055558214608134562",
-  "https://twitter.com/VaibhavKotharii/status/1912213578112782357",
+  // "https://twitter.com/VaibhavKotharii/status/1912213578112782357",
 ] as const;
 
 const TWITTER_SCRIPT_ID = "twitter-wjs";
@@ -226,12 +229,15 @@ export default function TweetsSection() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3 md:gap-6">
+        {/* Masonry: embeds differ in height, so grid rows would leave gaps. */}
+        <div className="columns-1 gap-5 md:columns-2 md:gap-6 xl:columns-3">
           {TWEET_URLS.map((url, index) => (
             <div
               key={getTweetIdFromUrl(url)}
               className={cn(
-                "tweet-wrapper relative min-h-[420px] w-full rounded-xl border border-line bg-surface/30 p-2 transition-colors hover:border-line-strong",
+                "tweet-wrapper relative mb-5 w-full break-inside-avoid rounded-xl md:mb-6 border border-line bg-surface/30 p-2 transition-colors hover:border-line-strong",
+                // Reserve room for the skeleton only; loaded cards hug the embed.
+                !widgetsLoaded && "min-h-[420px]",
                 widgetsLoaded && "animate-[fade-in-up_0.6s_ease-out_forwards] opacity-0",
               )}
               style={{ animationDelay: `${index * 100}ms` }}

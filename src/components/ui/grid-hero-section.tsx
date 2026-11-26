@@ -392,6 +392,15 @@ export default function GridHeroSection({
         <div className="border-b border-line px-6 py-14 md:px-10 md:py-20 lg:py-24">
           <div className="mx-auto flex max-w-6xl flex-col items-center gap-10 md:flex-row md:items-center md:justify-between md:gap-12">
             <div className="flex-1 text-center md:text-left">
+              <a
+                href="#askdot"
+                className="mb-4 inline-flex items-center gap-2 rounded-full border border-line-strong bg-surface/80 px-3 py-1.5 text-xs text-body transition-colors hover:border-line-hover hover:text-strong"
+              >
+                <span className="h-1.5 w-1.5 rounded-full bg-brand" aria-hidden />
+                New: Askdot, an AI assistant for your website
+                <span aria-hidden>→</span>
+              </a>
+              <br />
               <p className="mb-6 inline-flex items-center gap-2 border border-brand/40 px-3 py-1 text-[11px] font-medium uppercase tracking-[0.25em] text-brand">
                 <span aria-hidden>✕</span> THE INTRO
               </p>

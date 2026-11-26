@@ -12,6 +12,17 @@ export type Project = {
 export const allProjects: Project[] = [
   {
     id: "001",
+    label: "AI · SAAS",
+    title: "Askdot",
+    image: "/askdot.png",
+    technologies: ["Next.js", "Supabase", "pgvector", "Inngest", "OpenAI"],
+    description:
+      "Visitors leave when they can't find an answer. Give Askdot your web pages, PDFs, or FAQs, paste one line of code, and a chat widget answers from your content, shows where the answer came from, and admits when it doesn't know.",
+    github: "",
+    preview: "https://askdot.vercel.app/",
+  },
+  {
+    id: "002",
     label: "AI · AGENTIC",
     title: "Vantage",
     image: "/projects/vantage.png",
@@ -22,7 +33,7 @@ export const allProjects: Project[] = [
     preview: "https://vantage-solari.vercel.app/",
   },
   {
-    id: "002",
+    id: "003",
     label: "AI · COMMERCE",
     title: "Mandi",
     image: "/projects/mandi.png",
@@ -32,7 +43,7 @@ export const allProjects: Project[] = [
     github: "https://github.com/vaibhavkothari33/Mandi",
   },
   {
-    id: "003",
+    id: "004",
     label: "DEV TOOLS · WINDOWS",
     title: "opes-janitor",
     image: "/projects/janitor.png",
@@ -42,7 +53,7 @@ export const allProjects: Project[] = [
     github: "https://github.com/vaibhavkothari33/opes-janitor",
   },
   {
-    id: "004",
+    id: "005",
     label: "MOBILE · AI",
     title: "FiteX",
     image: "/projects/Fitex.png",
@@ -52,7 +63,7 @@ export const allProjects: Project[] = [
     github: "https://github.com/vaibhavkothari33/FiteX",
   },
   {
-    id: "005",
+    id: "006",
     label: "SECURITY",
     title: "Secure Wipe",
     image: "/projects/SIH.png",
@@ -63,7 +74,7 @@ export const allProjects: Project[] = [
     preview: "https://sih-bu.vercel.app/",
   },
   {
-    id: "006",
+    id: "007",
     label: "WEB3 · GAME",
     title: "Green Whistle",
     image: "/projects/Green.png",
@@ -74,7 +85,7 @@ export const allProjects: Project[] = [
     preview: "https://greenwhistle.vercel.app/",
   },
   {
-    id: "007",
+    id: "008",
     label: "AI · BLOCKCHAIN",
     title: "Mentora",
     image: "/projects/mentora.png",
@@ -85,7 +96,7 @@ export const allProjects: Project[] = [
     preview: "https://mentora-rust.vercel.app/",
   },
   {
-    id: "008",
+    id: "009",
     label: "AI · AGENTIC",
     title: "Codex",
     image: "https://pbs.twimg.com/media/G6tXKSFbIAAAIJ4?format=png&name=large",
@@ -96,7 +107,7 @@ export const allProjects: Project[] = [
     preview: "https://codex-nu-wine.vercel.app/",
   },
   { 
-    id: "009",
+    id: "010",
     label: "AI · EDTECH",
     title: "AI Code Reviewer",
     image: "/projects/aicode.png",
@@ -107,7 +118,7 @@ export const allProjects: Project[] = [
     preview: "",
   },
   {
-    id: "010",
+    id: "011",
     label: "WEB3 · STREAMING",
     title: "BlockBinge",
     image: "/projects/Block.png",
@@ -118,7 +129,7 @@ export const allProjects: Project[] = [
     preview: "https://blockbinge.vercel.app/",
   },
   {
-    id: "011",
+    id: "012",
     label: "AI · EDTECH",
     title: "Learn Loop",
     image: "/projects/learnloop.png",
@@ -129,7 +140,7 @@ export const allProjects: Project[] = [
     preview: "https://hackacinno.vercel.app/dashboard",
   },
   {
-    id: "012",
+    id: "013",
     label: "RSVP",
     title: "GitConnect",
     image: "/projects/gitcon.png",
@@ -140,7 +151,7 @@ export const allProjects: Project[] = [
     preview: "https://foss-git-con.vercel.app/",
   },
   {
-    id: "013",
+    id: "014",
     label: "Contract",
     title: "Trident Loans",
     image: "/projects/trident.png",
@@ -151,7 +162,7 @@ export const allProjects: Project[] = [
     preview: "https://tridentloans.vercel.app/",
   },
   {
-    id: "014",
+    id: "015",
     label: "EDTECH",
     title: "PathShala",
     image: "/projects/Pathshala.png",
@@ -162,7 +173,7 @@ export const allProjects: Project[] = [
     preview: "https://pathshala-rho.vercel.app/",
   },
   {
-    id: "015",
+    id: "016",
     label: "ACCESSIBILITY",
     title: "Sanjeevan",
     image: "https://i.ibb.co/7Jbhsgp/Screenshot-2024-12-25-020904.png",
@@ -173,7 +184,7 @@ export const allProjects: Project[] = [
     preview: "https://vaibhavkothari33.github.io/Hackfest/index.html",
   },
   {
-    id: "016",
+    id: "017",
     label: "DEV TOOLS",
     title: "CodeSketch",
     image:
@@ -186,7 +197,7 @@ export const allProjects: Project[] = [
       "https://marketplace.visualstudio.com/publishers/VaibhavKothari",
   },
   {
-    id: "017",
+    id: "018",
     label: "AI · MUSIC",
     title: "SentiTune",
     image: "https://i.ibb.co/gv493p3/Screenshot-2025-01-03-012106.png",
@@ -197,7 +208,7 @@ export const allProjects: Project[] = [
     preview: "https://vaibhavkothari33.github.io/SentiTune/",
   },
   {
-    id: "018",
+    id: "019",
     label: "FINTECH · OSS",
     title: "PaiseKaHisab",
     image: "https://i.ibb.co/28VpFr0/Screenshot-2025-01-03-011815.png",
@@ -208,7 +219,7 @@ export const allProjects: Project[] = [
     preview: "https://vaibhavkothari33.github.io/PaiseKaHisab/",
   },
   {
-    id: "019",
+    id: "020",
     label: "REALTIME",
     title: "Chatoipa",
     image:
@@ -219,7 +230,7 @@ export const allProjects: Project[] = [
     github: "https://github.com/vaibhavkothari33/Chatoipa",
   },
   {
-    id: "020",
+    id: "021",
     label: "FUN · WEB",
     title: "LeetCode Roaster",
     image:

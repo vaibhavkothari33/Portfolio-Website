@@ -112,8 +112,8 @@ const FloatingDockDesktop = ({
         mouseX.set(Infinity);
       }}
       className={cn(
-        "fixed bottom-5 left-1/2 z-50 flex h-[75px] -translate-x-1/2 items-end gap-4 rounded-3xl",
-        "border border-line bg-surface/70 px-4 pb-3 shadow-lg backdrop-blur-md",
+        "fixed bottom-5 left-3 z-50 flex h-[75px] items-end gap-1 rounded-3xl sm:left-1/2 sm:-translate-x-1/2 sm:gap-4",
+        "border border-line bg-surface/70 px-2 pb-3 sm:px-4 shadow-lg backdrop-blur-md",
         className
       )}
     >

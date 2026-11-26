@@ -11,8 +11,30 @@ export type MotionCut = {
 
 export const motionCuts: MotionCut[] = [
   {
-    id: "sythra",
+    id: "askdot",
     reel: "01",
+    title: "Askdot",
+    kind: "Launch film",
+    src: "/askdot-launch.mp4",
+    poster: "/motion/askdot.jpg",
+    duration: 47,
+    description:
+      "The launch film for Askdot: customer questions, a website's content going in, and a chat widget answering from it.",
+  },
+  {
+    id: "sythra-launch",
+    reel: "02",
+    title: "Sythra Launch",
+    kind: "Launch film",
+    src: "/sythra-launch-full-web.mp4",
+    poster: "/motion/sythra-launch.jpg",
+    duration: 72,
+    description:
+      "Learn by doing, not by watching: lessons, quick checks, coding labs, and a guided project inside Sythra.",
+  },
+  {
+    id: "sythra",
+    reel: "03",
     title: "Sythra Cinema",
     kind: "Product film",
     src: "/SythraCinemafinal.mp4",
@@ -23,7 +45,7 @@ export const motionCuts: MotionCut[] = [
   },
   {
     id: "agentic",
-    reel: "02",
+    reel: "04",
     title: "Sythra Agentic",
     kind: "Product demo",
     src: "/sythra-agentic-demo.mp4",
@@ -34,7 +56,7 @@ export const motionCuts: MotionCut[] = [
   },
   {
     id: "vantage",
-    reel: "03",
+    reel: "05",
     title: "Vantage",
     kind: "Product walkthrough",
     src: "/demo.mp4",

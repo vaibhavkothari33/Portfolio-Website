@@ -5,13 +5,13 @@ import type { Project } from "@/data/projects";
 export function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="flex h-full w-full flex-col rounded-xl border border-line bg-surface/40 p-3.5 md:p-4">
-      <div className="flex h-36 w-full items-center justify-center overflow-hidden rounded-lg border border-line/80 bg-well md:h-40">
+      <div className="flex aspect-[16/10] w-full items-center justify-center overflow-hidden rounded-lg border border-line/80 bg-well">
         <Image
           src={project.image}
           alt={project.title}
           width={640}
           height={400}
-          className="h-full w-full object-contain p-2"
+          className="h-full w-full object-contain"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
       </div>

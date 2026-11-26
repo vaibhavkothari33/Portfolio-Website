@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "../../styles/globals.css";
 import "./globals.css";
 import { ClientLayout } from "@/components/client-layout";
+import { AskdotWidget } from "@/components/askdot-widget";
 import { metadata as metadataConfig, jsonLd } from "./metadata.config";
 // import { LoadingProvider } from "@/components/providers/loading-provider";
 import { viewport } from './viewport'
@@ -58,6 +59,7 @@ export default function RootLayout({
         {/* <LoadingProvider> */}
           <ClientLayout>{children}</ClientLayout>
         {/* </LoadingProvider> */}
+        <AskdotWidget />
       </body>
     </html>
   );

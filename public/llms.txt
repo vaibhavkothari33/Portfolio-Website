@@ -28,6 +28,7 @@
 
 ## Projects
 - [Projects](https://vaibhavkothari.me/projects): Full project index.
+- [Askdot](https://askdot.vercel.app/): AI assistant for websites. Answers visitor questions from the site owner's own pages, PDFs, and FAQs, shows sources, and says when it does not know. Built with Next.js, Supabase pgvector, Inngest, and OpenAI.
 - [Vantage](https://vantage-solari.vercel.app/): Agentic competitive teardown — drop in a URL, watch the agent browse, get a structured report. GitHub: https://github.com/vaibhavkothari33/Vantage
 - [Mandi](https://github.com/vaibhavkothari33/Mandi): Razorpay AI Buildathon. Makes a Razorpay merchant transactable by an AI buyer; the LLM never holds spending authority.
 - [opes-janitor](https://github.com/vaibhavkothari33/opes-janitor): Reclaims disk space from developer tool caches on Windows. Dry run by default.

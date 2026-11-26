@@ -1,5 +1,6 @@
 // import { HeroHighlight, Highlight } from "@/components/ui/hero-highlight";
 import GridHeroSection from "@/components/ui/grid-hero-section";
+import AskdotSection from "@/components/ui/askdot-section";
 import ProjectSection from "@/components/ui/project-section";
 import MotionSection from "@/components/ui/motion-section";
 // import { Timeline } from "@/components/ui/timeline";
@@ -29,14 +30,15 @@ export default function Home() {
   return (
     <div>
       <GridHeroSection />
+      <AskdotSection />
 
       <ExperienceSection limit={4} showViewAllButton />
-      <ArticlesSection />
       <Skills />
       <ProjectSection />
       <MotionSection />
 
       <AchievementsSection />
+      <ArticlesSection />
       <Suspense fallback={<GitHubActivityLoading />}>
         <GitHubActivitySection />
       </Suspense>
